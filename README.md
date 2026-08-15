@@ -26,3 +26,6 @@ Images are in the public domain.
 
 ## What I learned
 I learned how to make interactive games through p5.js. Specifically, I implemented sprite movement, sprite collision, and keyboard interaction.
+
+## About
+Built in Summer 2026.
